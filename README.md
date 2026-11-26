@@ -338,15 +338,6 @@ The design uses separate schematic sheets for the MCU, sensors, power and extern
 - Validate ESC signal generation and receiver input.
 - Conduct controlled hardware and flight testing.
 
----
-
-## Tools and Technologies
-
-- **KiCad** – Schematic capture and PCB design.
-- **STM32F405** – Main microcontroller platform.
-- **PCB Design** – Four-layer routing, power distribution and grounding.
-- **Embedded Hardware** – Sensor integration and peripheral interfaces.
-- **Electronics Debugging** – Multimeter-based power and continuity checks.
 
 ---
 
